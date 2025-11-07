@@ -1,0 +1,52 @@
+{
+  "app": {
+    "title": "給水マップ",
+    "description": "日本全国の無料給水スポットを探す"
+  },
+  "nav": {
+    "map": "マップ",
+    "stats": "マイ統計",
+    "about": "について"
+  },
+  "map": {
+    "search": "場所を検索...",
+    "findNearby": "近くのスポットを探す",
+    "filter": "フィルター",
+    "types": {
+      "public": "公共",
+      "restaurant": "レストラン",
+      "cafe": "カフェ",
+      "hotel": "ホテル",
+      "station": "駅",
+      "other": "その他"
+    }
+  },
+  "station": {
+    "verified": "認証済み",
+    "refills": "給水回数",
+    "openingHours": "営業時間",
+    "getDirections": "経路を検索",
+    "reportIssue": "問題を報告",
+    "addRefill": "ここで給水しました!"
+  },
+  "stats": {
+    "title": "あなたの貢献",
+    "totalRefills": "総給水回数",
+    "bottlesSaved": "削減したペットボトル",
+    "co2Saved": "CO₂削減量",
+    "plasticSaved": "プラスチック削減量",
+    "shareImpact": "貢献をシェア"
+  },
+  "share": {
+    "title": "{bottles}本のペットボトルを削減しました!",
+    "text": "一緒にプラスチック削減に取り組みましょう。給水マップで近くの給水スポットを探せます。",
+    "copied": "リンクをコピーしました!"
+  },
+  "about": {
+    "title": "給水マップについて",
+    "mission": "私たちは、日本全国の無料給水スポットを見つけやすくすることで、使い捨てペットボトルを削減することを目指しています。",
+    "forTourists": "観光客にも地元の方にも便利。一緒により持続可能な未来を創りましょう。",
+    "addStation": "スポットを追加",
+    "contact": "お問い合わせ"
+  }
+}

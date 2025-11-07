@@ -1,0 +1,52 @@
+{
+  "app": {
+    "title": "Refill Map",
+    "description": "Find free water refill stations in Japan"
+  },
+  "nav": {
+    "map": "Map",
+    "stats": "My Stats",
+    "about": "About"
+  },
+  "map": {
+    "search": "Search location...",
+    "findNearby": "Find nearby stations",
+    "filter": "Filter",
+    "types": {
+      "public": "Public",
+      "restaurant": "Restaurant",
+      "cafe": "Cafe",
+      "hotel": "Hotel",
+      "station": "Station",
+      "other": "Other"
+    }
+  },
+  "station": {
+    "verified": "Verified",
+    "refills": "refills",
+    "openingHours": "Opening Hours",
+    "getDirections": "Get Directions",
+    "reportIssue": "Report Issue",
+    "addRefill": "I refilled here!"
+  },
+  "stats": {
+    "title": "My Impact",
+    "totalRefills": "Total Refills",
+    "bottlesSaved": "Plastic Bottles Saved",
+    "co2Saved": "CO₂ Saved",
+    "plasticSaved": "Plastic Saved",
+    "shareImpact": "Share My Impact"
+  },
+  "share": {
+    "title": "I saved {bottles} plastic bottles!",
+    "text": "Join me in reducing plastic waste. Find water refill stations near you on Refill Map.",
+    "copied": "Link copied to clipboard!"
+  },
+  "about": {
+    "title": "About Refill Map",
+    "mission": "Our mission is to reduce single-use plastic bottles by making it easy to find free water refill stations across Japan.",
+    "forTourists": "Perfect for tourists and locals alike, help us create a more sustainable future.",
+    "addStation": "Add a Station",
+    "contact": "Contact Us"
+  }
+}
